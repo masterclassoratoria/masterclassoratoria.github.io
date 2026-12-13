@@ -46,6 +46,12 @@ nav .brand{font-family:"Bebas Neue";font-size:26px;letter-spacing:1px}
 nav .brand span{color:var(--red2)}
 nav .navbtn{font-size:14px;font-weight:700;text-decoration:none;background:var(--red);padding:10px 18px;border-radius:8px}
 
+/* vsl */
+.vsl{padding:10px 0 60px}
+.vsl .frame{position:relative;max-width:980px;margin:0 auto;border-radius:18px;overflow:hidden;border:1px solid #2a2a2c;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 6px rgba(196,30,36,.08)}
+.vsl video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0e0e0f}
+.vsl .cap{text-align:center;margin:0 auto 18px;font-size:15px;color:var(--mut)}
+.vsl .cta{text-align:center;margin-top:28px}
 /* hero */
 .hero{padding:70px 0 40px;position:relative;overflow:hidden}
 .hero:after{content:"";position:absolute;right:-200px;top:-120px;width:700px;height:700px;background:radial-gradient(circle,rgba(196,30,36,.22),transparent 65%);pointer-events:none}
@@ -221,6 +227,19 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     </div>
   </div>
 </header>
+
+<!-- VSL -->
+<section class="vsl" id="video">
+  <div class="wrap">
+    <p class="cap"><b style="color:var(--txt)">Mira este video de 3 minutos</b> antes de seguir leyendo.</p>
+    <div class="frame">
+      <video controls playsinline preload="metadata" poster="media/vsl-poster.jpg">
+        <source src="media/vsl.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="cta"><a class="btn js-checkout" href="#oferta">Quiero ordenar mi vida <span class="arr">→</span></a></div>
+  </div>
+</section>
 
 <!-- TEASER -->
 <div class="teaser">
