@@ -225,6 +225,18 @@ footer{max-width:1050px;margin:0 auto;padding:16px 24px 90px;text-align:right;fo
   .crowd img{aspect-ratio:4/3}
 }
 </style>
+<!-- Meta Pixel (GROW Academy Landing Hotmart) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1839442124010554');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1839442124010554&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
 </head>
 <body>
 
@@ -496,7 +508,8 @@ footer{max-width:1050px;margin:0 auto;padding:16px 24px 90px;text-align:right;fo
 
 <script>
   const WA = "https://pay.hotmart.com/X108369491L";
-  document.querySelectorAll("a.wa").forEach(a => { a.href = WA; a.target = "_blank"; a.rel = "noopener"; });
+  document.querySelectorAll("a.wa").forEach(a => { a.href = WA; a.target = "_blank"; a.rel = "noopener";
+    a.addEventListener("click", () => { if (window.fbq) fbq("track", "InitiateCheckout", {value: 16.90, currency: "USD", content_name: "GROW Academy"}); }); });
 
   const sticky = document.getElementById("sticky"), hero = document.getElementById("inicio");
   addEventListener("scroll", () => sticky.classList.toggle("show", scrollY > hero.offsetHeight * .8 && (innerHeight + scrollY) < document.body.scrollHeight - 260), {passive: true});
